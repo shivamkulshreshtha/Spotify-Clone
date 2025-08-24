@@ -1,0 +1,26 @@
+.flex {
+  display: flex;
+}
+.justify-content {
+  justify-content: center;
+}
+
+.align-items {
+  align-items: center;
+}
+
+.border {
+  border: 2px solid red;
+}
+
+.rounded {
+  border-radius: 7px;
+}
+
+.m1 {
+  margin: 5px;
+}
+
+.p1 {
+  padding: 10px;
+}
